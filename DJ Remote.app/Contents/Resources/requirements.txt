@@ -1,3 +1,0 @@
-python-rtmidi
-pyobjc-framework-Quartz
-qrcode
