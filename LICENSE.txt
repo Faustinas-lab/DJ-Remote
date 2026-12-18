@@ -1,0 +1,75 @@
+DJ Remote — Proprietary License
+Copyright (c) 2026 Faustinas. All rights reserved.
+
+This software ("DJ Remote") and its source code are the property of the
+copyright holder. "DJ Remote" is an independent project and is not
+affiliated with, endorsed by, or sponsored by AlphaTheta Corporation,
+Pioneer DJ, or rekordbox. Any references to those names are used solely
+to describe hardware/software compatibility.
+
+1. GRANT OF LICENSE (free/base tier)
+   The copyright holder grants any person who obtains a copy of the
+   compiled application ("the Software") a non-exclusive, non-transferable,
+   revocable license to:
+     a) install and run the Software for personal or internal use; and
+     b) use the free/base feature set described in the project's README.
+
+2. RESTRICTIONS
+   Except as expressly permitted above, you may NOT, without prior
+   written permission from the copyright holder:
+     a) sell, resell, sublicense, rent, lease, or otherwise distribute
+        the Software or any paid ("Pro") tier, feature, license key, or
+        unlock mechanism for commercial gain;
+     b) copy, modify, reverse-engineer, decompile, disassemble, or
+        otherwise attempt to derive the source code of any compiled or
+        obfuscated portion of the Software, except to the extent such
+        restriction is prohibited by applicable law;
+     c) remove or alter any copyright, trademark, or attribution notices;
+     d) use the Software to build a competing product;
+     e) represent the Software as being produced, certified, or endorsed
+        by AlphaTheta, Pioneer DJ, or rekordbox.
+
+3. PRO / PAID FEATURES
+   Certain features may be offered under a separate paid license (e.g. a
+   one-time purchase or license key). Purchasing a Pro license grants you
+   a personal, non-transferable right to use the unlocked features; it
+   does NOT transfer any ownership of the Software, grant you the right
+   to redistribute it, or waive any restriction in Section 2.
+
+4. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NONINFRINGEMENT. THIS IS BETA SOFTWARE: FEATURES, MIDI MAPPINGS, AND
+   HARDWARE COMPATIBILITY ARE NOT FULLY VERIFIED AND MAY NOT WORK AS
+   EXPECTED. DO NOT RELY ON THIS SOFTWARE FOR A LIVE PERFORMANCE WITHOUT
+   YOUR OWN TESTING.
+
+5. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION
+   WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE,
+   INCLUDING BUT NOT LIMITED TO DAMAGE TO EQUIPMENT, LOST PERFORMANCES,
+   OR LOST REVENUE.
+
+6. THIRD-PARTY COMPONENTS
+   This Software bundles or depends on third-party open-source libraries
+   (e.g. python-rtmidi, pyobjc, qrcode, Pillow). Those components remain
+   governed by their own licenses; this license does not restrict rights
+   already granted under those licenses.
+
+7. TERMINATION
+   This license is automatically terminated if you breach any of its
+   terms. Upon termination you must stop using the Software and delete
+   all copies in your possession.
+
+8. GOVERNING LAW
+   This license is governed by the laws of Lithuania, without regard to
+   its conflict-of-law principles.
+
+---
+This is a template, not legal advice. Before public release — especially
+once you start charging for a Pro tier — have a lawyer in your
+jurisdiction review this text, confirm it fits how you plan to sell
+license keys (e.g. via Gumroad), and check the exact license terms of
+every third-party library you bundle.

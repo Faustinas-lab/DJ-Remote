@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>DJ Remote</string>
+	<key>CFBundleExecutable</key>
+	<string>DJRemote</string>
+	<key>CFBundleIdentifier</key>
+	<string>app.djremote.beta</string>
+	<key>CFBundleName</key>
+	<string>DJ Remote</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.4</string>
+	<key>CFBundleVersion</key>
+	<string>4</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>DJ Remote susieja telefoną ir šį Mac per vietinį Wi-Fi tinklą.</string>
+</dict>
+</plist>
